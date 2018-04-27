@@ -7,3 +7,4 @@ Work for first week:
 - Find Linter tests that don't work (maybe they are commented out) and deprecation warnings.
 - Formulate user stories. Might be ("Fix bug xy").
 - Have a look at the code and try to have a look where we want to go to.
+- Fix SLPrefernces UI theme
