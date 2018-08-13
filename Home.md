@@ -1,6 +1,6 @@
 # Welcome to the SwaLint wiki!
 ## What is SwaLint?
-SwaLint is a code critics tool for Smalltalk projects. It provides you over 150 different rules from ten different categories, that will lint your code to make it easier for you to find defects and code smells, give you an overview over your software system and its metrics to increase the overall code quality. 
+SwaLint is a code critics tool for Smalltalk projects. It provides you over 150 different rules from ten different categories, that will lint your code to make it easier for you to find defects and code smells, give you an overview over your software system and its metrics so you can increase the overall code quality. 
 
 ## [How to install and use SwaLint](https://github.com/hpi-swa-teaching/SwaLint/wiki/How-to-install-and-use)
 
