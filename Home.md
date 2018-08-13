@@ -22,6 +22,11 @@ Go to the [latest release of SwaLint](https://github.com/hpi-swa-teaching/SwaLin
 ```
 
 ## How do I use it?
+Click ```Apps > SwaLint Code Critis``` and the overview window will open.
+On the left you will see all _Categories_ you can choose from. If you select one, the corresponding classes will be added in the middle window. The _Classes_ you select here are those, which will be linted.
+The _Rules_ for the linting can be chosen on the right. In the top right corner you will see the _Linter Rules Categories_ you can choose from, among them you will find the concrete _Linter Rules_. If you select one you will see its description in the right bottom corner.
+If you have made your selection you can choose whether you want to make a one time linting by clicking the _Run Selected_ button or configure the linter to run on every code change by clicking _Start AutoLinting_ that will show a defects-overview inspired by the _Test Auto Runner_.
+Furthermore you will find plenty of configuration options when clicking the _Options_ button. You can primarily set thresholds and enabled/disable the appearance of extra rules.
 
 ## How can I contribute?
 
