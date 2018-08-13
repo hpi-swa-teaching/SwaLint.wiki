@@ -1,4 +1,4 @@
-### _**"Don't ask what SwaLint can do for you, ask what you can do for SwaLint!"**_
+### _**And so my fellow SWT-students: Ask not what SwaLint can do for you, ask what you can do for SwaLint!**_
 
 Just kidding, here is a list of ideas that could be done/improved in the future
 * Improve Autolinting
@@ -16,3 +16,4 @@ Just kidding, here is a list of ideas that could be done/improved in the future
 * Automated fixing
   * For simple rules (e.g. _dotsAfterReturnConsistency_) the linter should suggest an automated fix.
 
+* And as always there are plenty of things to improve and refactor!
