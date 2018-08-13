@@ -9,6 +9,6 @@ SwaLint is a code critics tool for Smalltalk projects. It provides you over 150 
 ## [Ideas for the future](https://github.com/hpi-swa-teaching/SwaLint/wiki/Plans-for-the-future-~-What-YOU-can-do!)
 
 ## How to contribute
-When you find any bugs/issues, experience rules that do not work the way you would expect them to work please create a GitHub issue, which will be addressed as soon as possible.
+When you find any bugs/issues, experience rules that do not work the way you would expect them to work please create a GitHub issue, which will be addressed as soon as possible (if this project happens to be maintained at this time).
 Furthermore we are happy about any provided pull requests.
 Choose SwaLint as your topic for SWT!
