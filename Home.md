@@ -14,4 +14,4 @@ Furthermore we are happy about any provided pull requests.
 Choose SwaLint as your topic for SWT!
 
 
-**Happy Linting**
+**Happy Linting!**
