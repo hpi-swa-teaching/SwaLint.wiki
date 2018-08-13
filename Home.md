@@ -29,7 +29,7 @@ If you have made your selection you can choose whether you want to make a one ti
 Furthermore you will find plenty of configuration options when clicking the _Options_ button. You can primarily set thresholds and enabled/disable the appearance of extra rules.
 
 ## How can I contribute?
-When you find any bugs/issues, experience rules that do not work the way you would expect them to work please create a GitHub issue, which we will try to address as soon as possible.
+When you find any bugs/issues, experience rules that do not work the way you would expect them to work please create a GitHub issue, which will be addressed as soon as possible.
 Furthermore we are happy about any provided pull requests.
 
 ## What is already done?
