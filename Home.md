@@ -12,3 +12,6 @@ SwaLint is a code critics tool for Smalltalk projects. It provides you over 150 
 When you find any bugs/issues, experience rules that do not work the way you would expect them to work please create a GitHub issue, which will be addressed as soon as possible (if this project happens to be maintained at this time).
 Furthermore we are happy about any provided pull requests.
 Choose SwaLint as your topic for SWT!
+
+
+**Happy Linting**
