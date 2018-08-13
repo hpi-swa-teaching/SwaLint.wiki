@@ -18,6 +18,3 @@ Both are build with toolbuilder (ask you tutor/go to the lectures). Since they u
 
 There are also a few classes named overview pyramid (the one you'll see in one of the refactoring lecture (and it's likely to be relevant for the final exam)). We didn't write that, it's from another group working on the linter before us. It didn't work for us and we had enough other problems to fix, so we simply disabled it for now. But maybe you want to make it work again (it might very well be easy to fix, we didn't really tried to make it work).
 
-
-Happy linting!
-
