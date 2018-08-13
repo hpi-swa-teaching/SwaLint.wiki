@@ -34,10 +34,6 @@ Go to the [latest release of SwaLint](https://github.com/hpi-swa-teaching/SwaLin
   load: #default]
     on: MetacelloSkipDirtyPackageLoad
     do: [:e | e resume: false]
-  get;
-  load: #default]
-    on: MetacelloSkipDirtyPackageLoad
-    do: [:e | e resume: false]
 ```
 
 ## How do I use SwaLint?
