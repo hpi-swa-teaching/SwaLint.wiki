@@ -1,4 +1,5 @@
 ## How can I install SwaLint?
+### Latest release
 
 There are two ways of installing the latest release. You can either use a SAR file or Metacello.
 
@@ -12,6 +13,27 @@ Go to the [latest release of SwaLint](https://github.com/hpi-swa-teaching/SwaLin
 [Metacello new
   baseline: 'SwaLint';
   repository: 'github://hpi-swa-teaching/SwaLint:release/packages';
+  get;
+  load: #default]
+    on: MetacelloSkipDirtyPackageLoad
+    do: [:e | e resume: false]
+```
+
+
+
+### Latest develop version
+
+#### Metaclleo
+1. Make sure you have [metacello](https://github.com/Metacello/metacello) installed.
+2. Load the project with (it might ask you to click "Proceed" several times):
+```Smalltalk
+[Metacello new
+  baseline: 'SwaLint';
+  repository: 'github://hpi-swa-teaching/SwaLint:develop/packages';
+  get;
+  load: #default]
+    on: MetacelloSkipDirtyPackageLoad
+    do: [:e | e resume: false]
   get;
   load: #default]
     on: MetacelloSkipDirtyPackageLoad
