@@ -3,7 +3,7 @@ apparently your project involves the SWALinter. Since it's codebase is somewhat 
 The Linter was originally developed by Tobias Pape a long time ago, who might still be part of the SWA-teaching group. We worked on it in 2018.
 So what do you need to know about the Linter? First off, let's have a look on the "architecture" (it's not 100% accurate, but captures some aspects).
 
-<<Picture from our presentation>>
+Here should be the picture from our presentation!
 
 As you can see, there is no GUI here, these classes are responsible for the linting logic. The TestRunner runs a certain environment consisting of test classes and test cases (aka linter rules).
 In order to do that, it relies on the PlugIns, which contain the actual rules (for example: dotsAfterReturn, which goes through all messages of a class, counts the number of messages with dots after return and then returns the percentage as a result).
