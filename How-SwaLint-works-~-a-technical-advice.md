@@ -6,7 +6,8 @@ So what do you need to know about the Linter? First off, let's have a look on th
 ![](https://raw.githubusercontent.com/hpi-swa-teaching/SwaLint/leo-tests/architektur_linter.PNG)
 
 As you can see, there is no GUI here, these classes are responsible for the linting logic. The TestRunner runs a certain environment consisting of test classes and test cases (aka linter rules).
-In order to do that, it relies on the PlugIns, which contain the actual rules (for example: _dotsAfterReturn_, which goes through all messages of a class, counts the number of messages with dots after return and then returns the percentage as a result).
+In order to do that, it relies on the PlugIns, which contain the actual rules (for example: _dotsAfterReturn_, which goes through all messages of a class, counts the number of messages with dots after return and then returns file:///home/bjoern/Pictures/tiger-animal_1025143.jpg
+the percentage as a result).
 Rule methods got pragmas (If you don't know what this is, how to use it etc.? - Ask your tutor!) that contain, among others, name, category and description of a rule which will be shown to the user. You can create a new rule just by adding another method like this, with new name and functionality. If you do add own tests, have a look on the _SLTestObjects_. Also, we highly recommend to look at similar, existing tests.
 One special PlugIn is the _SLSmallLintPlugIn_, since it gets all of its logic from the outside, the RB (RefactoringBrowser) package. So the SLSmallLintPlugIn class just redirects a call to a specific linter rule to the corresponding RB-class, e.g. _RBPrecedenceRule_ (naming is alway _RB_ as prefix, then the actual name followed by _Rule_ as postfix).
 Some of the RB stuff is somewhat unreliable (especially spellchecking, do not trust it). When we worked at the project we went through and checked for all these rules (except for like spellchecking and such) if they did what they claimed to do. 
