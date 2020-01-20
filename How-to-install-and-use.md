@@ -23,7 +23,7 @@ Go to the [latest release of SwaLint](https://github.com/hpi-swa-teaching/SwaLin
 
 ### Latest develop version
 
-#### Metaclleo
+#### Metacello
 1. Make sure you have [metacello](https://github.com/Metacello/metacello) installed.
 2. Load the project with (it might ask you to click "Proceed" several times):
 ```Smalltalk
