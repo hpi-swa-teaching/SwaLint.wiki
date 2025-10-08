@@ -37,7 +37,12 @@ Go to the [latest release of SwaLint](https://github.com/hpi-swa-teaching/SwaLin
 ```
 
 ## How do I use SwaLint?
-Click ```Apps > SwaLint Code Critics``` and the overview window will open.
+Click ```Apps > SwaLint Browser``` and select the system categories and classes to analyze. In the resulting browser, you can browse through the different tests in the left pane and through the different violating classes and methods in the right panes. You can also edit methods here or delete them from the browser via <kbd>Cmd</kbd> + <kbd>d</kbd>. Through the Run button at the top, you can rerun tests. The option button allows variables preferences for tweaking different rules and filtering methods for testing.
+
+### Legacy UI
+Other than the SwaLint Browser, this tool requires you to select a set of rules upfront before browsing the results. In a later analysis we found out that this reduces the understanding of the tests' functioning as well overall interactivity during browsing.
+
+Click ```Apps > SwaLint Code Critics (legacy)``` and the overview window will open.
 
 On the left you will see all _Categories_ you can choose from. If you select one, the corresponding classes will be added in the middle window. The _Classes_ you select here are those, which will be linted.
 The _Rules_ for the linting can be chosen on the right. In the top right corner you will see the _Linter Rules Categories_ you can choose from, among them you will find the concrete _Linter Rules_. If you select one you will see its description in the right bottom corner.  
