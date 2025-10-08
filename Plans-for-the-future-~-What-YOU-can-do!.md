@@ -9,11 +9,13 @@ Just kidding, here is a list of ideas that could be done/improved in the future
   * An integration with SmalltalkCI so that commits fail when the linter finds defects for the project.
   * Ignoring of defects is necessary for this.
 
-* Overview pyramid
-  * It would be nice if the overview pyramid is fixed and integrated again.
-  * one could also think of other/more visualizations.
+* System browser integration
 
 * Automated fixing
   * For simple rules (e.g. _dotsAfterReturnConsistency_) the linter should suggest an automated fix.
 
 * And as always there are plenty of things to improve and refactor!
+
+---
+
+Please browse the open issues for more ideas and talk to Christoph Thiede (@LinqLover)!
